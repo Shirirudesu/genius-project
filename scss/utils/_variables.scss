@@ -1,0 +1,24 @@
+:root {
+  --bg-page: #8f98a5;
+  --bg-overlay: rgba(0, 0, 0, 0.3);
+  --bg-modal: #041c3b;
+  --bg-input: #051529;
+  --border-input: #3b4a63;
+  --accent: #4d8dff;
+  --accent-hover: #3a7af0;
+  --text-main: #ffffff;
+  --text-muted: #a7b3c9;
+  --radius-modal: 32px;
+  --radius-input: 999px;
+
+  --color-brand-normal: #819b57;
+  --color-brand-light: #cfcfbc;
+  --color-brand-dark: #465929;
+  --color-primary-light: #faf4ea;
+  --color-primary-dark: #31261a;
+  --color-secondary-dark: #a18268;
+}
+
+$bp-mobile: 480px;
+$bp-tablet: 768px;
+$bp-desktop: 1280px;
